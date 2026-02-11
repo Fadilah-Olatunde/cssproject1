@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Claswork</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+      .image {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+
+      .grid-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        row-gap: 20px;
+        column-gap: 20px;
+        padding: 50px;
+        font-size: 16px;
+        text-align: center;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+      }
+
+      .grid-container div {
+        border: 2px solid black;
+        border-radius: 10px;
+        padding: 0px 0px 10px 0px;
+      }
+
+      .Footer {
+        background-color: black;
+        font-size: 20px;
+        padding: 50px;
+        text-align: center;
+        /* margin: 50px; */
+      }
+      .Footer input {
+        background-color: transparent;
+        color: white;
+        padding: 10px;
+        margin: 10px 0;
+        border: none;
+        border-bottom: 3px solid white;
+        width: 300px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+      }
+      #submit-button {
+        background-color: white;
+        color: black;
+        width: 200px;
+        padding: 10px 50px;
+      }
+      .second-header {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <header
+      style="
+        display: flex;
+        gap: 20px;
+        padding: 20px;
+        background-color: white;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+      "
+    >
+      <ul style="display: flex; gap: 20px; list-style: none">
+        <li style="font-weight: 700">Royal Brightness</li>
+        <li>Home</li>
+        <li>Features</li>
+        <li>Pricing</li>
+        <li style="color: gray">Disabled</li>
+      </ul>
+    </header>
+
+    <div
+      style="
+        background-color: rgb(202, 200, 200);
+        padding: 100px 50px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        display: flex;
+        align-items: center;
+        gap: 100px;
+        height: 60vh;
+      "
+    >
+      <div>
+        <h2>Discover Amazing Products</h2>
+        <p
+          style="
+            font-size: 20px;
+            line-height: 30px;
+            font-weight: lighter;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            width: 500px;
+          "
+        >
+          Shop the latest trends and find everything you need at unbeatable
+          prices. Quality products, fast shipping, and excellent customer
+          service
+        </p>
+        <br /><br />
+
+        <input
+          type="button"
+          value="Shop Now"
+          style="
+            background-color: black;
+            color: white;
+            border: none;
+            padding: 10px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+          "
+        />
+
+        <input
+          type="button"
+          value="Learn More"
+          style="
+            background-color: white;
+            color: black;
+            border-color: white;
+            padding: 10px;
+            border: none;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+          "
+        />
+      </div>
+
+      <br /><br />
+
+      <img
+        style="width: 500px; border-radius: 50px"
+        src="images/best-free-travel-images-main-image-hd-op.jpg"
+        alt=""
+      />
+    </div>
+    <br /><br />
+
+    <h1 style="margin-left: 50px">Your home of Gadgets....</h1>
+
+    <div style="display: flex; gap: 10px">
+      <div style="margin: 50px">
+        <img
+          style="
+            width: 200px;
+            height: 200px;
+            border: 5px double black;
+            border-radius: 50%;
+            object-fit: cover;
+          "
+          src="images/laptop.jpg"
+          alt=""
+        />
+        <br /><br />
+        <h2>Affordable Laptops</h2>
+      </div>
+
+      <div style="margin: 50px">
+        <img
+          style="
+            width: 200px;
+            height: 200px;
+            border: 5px double black;
+            border-radius: 50%;
+            object-fit: cover;
+          "
+          src="images/mobile phone.jpg"
+          alt=""
+        />
+        <br /><br />
+        <h2>Quality Smartphones</h2>
+      </div>
+
+      <div style="margin: 50px">
+        <img
+          style="
+            width: 200px;
+            height: 200px;
+            border: 5px double black;
+            border-radius: 50%;
+            object-fit: cover;
+          "
+          src="images/gaming console.jpg"
+          alt=""
+        />
+        <br /><br />
+        <h2>Latest gaming consoles</h2>
+      </div>
+
+      <div style="margin: 50px">
+        <img
+          style="
+            width: 200px;
+            height: 200px;
+            border: 5px double black;
+            border-radius: 50%;
+            object-fit: cover;
+          "
+          src="images/various gadgets.jpg"
+          alt=""
+        />
+        <br /><br />
+        <h2>Various Quality Gadgets</h2>
+      </div>
+    </div>
+    <br /><br />
+    <h1 style="text-align: center" class="second-header">Featured Products</h1>
+    <br />
+    <p style="text-align: center" class="second-header">
+      Discover our handpicked selection of premium products at amazing prices
+    </p>
+    <br /><br />
+    <div class="grid-container">
+      <div>
+        <img class="image" src="images/laptop.jpg" alt="" />
+        <br /><br />
+        <p>Laptops</p>
+        &#11088;&#11088;&#11088;&#11088;
+      </div>
+      <div>
+        <img class="image" src="images/gaming console.jpg" alt="" />
+        <br /><br />
+        <p>Gaming console</p>
+        &#11088;&#11088;&#11088;&#11088;
+      </div>
+      <div>
+        <img
+          class="image"
+          src="images/best-free-travel-images-main-image-hd-op.jpg"
+          alt=""
+        />
+        <br /><br />
+        <p>Camera</p>
+        &#11088;&#11088;&#11088;&#11088;
+      </div>
+      <div>
+        <img class="image" src="images/various gadgets.jpg" alt="" />
+        <br /><br />
+        <p>Various Gadgets</p>
+        &#11088;&#11088;&#11088;&#11088;
+      </div>
+      <div>
+        <img class="image" src="images/laptop.jpg" alt="" />
+        <br /><br />
+        <p>Laptops</p>
+        &#11088;&#11088;&#11088;&#11088;
+      </div>
+      <div>
+        <img class="image" src="images/gaming console.jpg" alt="" />
+        <br /><br />
+        <p>Gaming console</p>
+        &#11088;&#11088;&#11088;&#11088;
+      </div>
+      <div>
+        <img
+          class="image"
+          src="images/best-free-travel-images-main-image-hd-op.jpg"
+          alt=""
+        />
+        <br /><br />
+        <p>Camera</p>
+        &#11088;&#11088;&#11088;&#11088;
+      </div>
+      <div>
+        <img class="image" src="images/various gadgets.jpg" alt="" />
+        <br /><br />
+        <p>Various Gadgets</p>
+        &#11088;&#11088;&#11088;&#11088;
+      </div>
+    </div>
+    <br /><br />
+    <div class="Footer">
+      <input type="text" placeholder="Username" /><br />
+      <input type="text" placeholder="Email" /><br />
+      <input type="text" placeholder="Phone Number" /><br />
+      <input type="text" placeholder="Password" /><br />
+      <input type="submit" value="Sign Up" id="submit-button" />
+    </div>
+  </body>
+</html>
